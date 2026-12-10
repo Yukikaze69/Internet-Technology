@@ -1,6 +1,11 @@
 <?php
-echo 'Name: Pattawee Surname: Dulyapen 
-ID: 6830202230 
-Major: Science 
-Year: 2';
+$x = 2026;
+$y = 2007;
+
+$age = $x - $y;
+echo 'Name: Pattawee Surname: Dulyapen <br>';
+echo 'ID: 6830202230 <br>';
+echo 'Major: Science <br>';
+echo 'Year: 2 <br>';
+echo 'Age: ' . $age;
 ?>
